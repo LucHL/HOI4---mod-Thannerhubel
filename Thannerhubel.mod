@@ -1,0 +1,16 @@
+version="1.17.5"
+tags={
+	"Alternative History"
+	"Gameplay"
+	"Historical"
+	"Events"
+	"Map"
+	"National Focuses"
+	"Technologies"
+	"Utilities"
+	"Ideologies"
+	"Graphics"
+}
+name="Thannerhubel"
+supported_version="1.17.5.2"
+path="/home/luc/.local/share/Paradox Interactive/Hearts of Iron IV/mod/Thannerhubel"
